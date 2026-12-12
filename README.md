@@ -41,48 +41,43 @@ This is the same interface that's live at [countdown.danielthepope.co.uk](https:
 # Word list
 I am using the [Aspell](http://wordlist.aspell.net/dicts/) word list.
 ```
-Custom wordlist generated from http://app.aspell.net/create using SCOWL
-with parameters:
-  diacritic: strip
-  max_size: 70
-  max_variant: 1
-  special: <none>
-  spelling: GBs GBz
+Custom wordlist generated from https://app.aspell.net/create using
+the English Speller Database (ESDB) with parameters:
+  Size: 70 (large)
+  Spelling: GB
+  Variant Level: 1 *default*
+  Special: <none>
+  Diacritics: strip
 
-Using Git Commit From: Mon Dec 7 20:14:35 2020 -0500 [5ef55f9]
+https://wordlist.aspell.net
 
-Copyright 2000-2019 by Kevin Atkinson
+ESDB Git Revision: Thu Dec 3 19:08:18 2026 -0500 [92f7c7b]
+App Git Revision: Sun Dec 6 21:44:43 2026 -0500 [cb27e14]
 
-  Permission to use, copy, modify, distribute and sell these word
-  lists, the associated scripts, the output created from the scripts,
-  and its documentation for any purpose is hereby granted without fee,
-  provided that the above copyright notice appears in all copies and
-  that both that copyright notice and this permission notice appear in
-  supporting documentation. Kevin Atkinson makes no representations
-  about the suitability of this array for any purpose. It is provided
-  "as is" without express or implied warranty.
+Copyright 2000-2026 by Kevin Atkinson
 
-Copyright (c) J Ross Beresford 1993-1999. All Rights Reserved.
+Permission to use, copy, modify, distribute, and sell any part of the English
+Speller Database (ESDB, previously known as SCOWLv2), or word lists
+created from it, is hereby granted without fee, provided that the above
+copyright notice appears in all copies and that both the above copyright
+notice and this notice appear in supporting documentation.  Kevin Atkinson
+makes no representations about the suitability of this database for any
+purpose.  It is provided "as is" without express or implied warranty.
 
-  The following restriction is placed on the use of this publication:
-  if The UK Advanced Cryptics Dictionary is used in a software package
-  or redistributed in any form, the copyright notice must be
-  prominently displayed and the text of this document must be included
-  verbatim.
+ESDB is derived from many sources, most of which are in the Public Domain.
+Data from the Corpus of Contemporary American English (COCA) was also used.
 
-  There are no other restrictions: I would like to see the list
-  distributed as widely as possible.
+All data from COCA comes from 3-gram data that is not freely available;
+however, the usage is within the rights given by the NDA that was signed when
+purchasing the data.  Data from COCA is also used in such a way that a
+separate COCA license is not required as long as this notice is preserved.
+More information on COCA is available at https://www.english-corpora.org/.
 
-Special credit also goes to Alan Beale <biljir@pobox.com> as he has
-given me an incredible amount of feedback and created a number of
-special lists (those found in the Supplement) in order to help improve
-the overall quality of SCOWL.
-
-Many sources were used in the creation of SCOWL, most of them were in
-the public domain or used indirectly.  For a full list please see the
-SCOWL readme.
-
-http://wordlist.aspell.net/
+The primary source of words for ESDB comes from 12dicts and ENABLE2K.  Both
+are in the Public Domain, but Alan Beale <biljir@pobox.com> deserves special
+credit as he is the author of 12dicts and a major contributor to ENABLE2K.  In
+addition, he gave me an incredible amount of feedback and created a number of
+special lists in order to help improve the overall quality of ESDB.
 ```
 
 I've previously used the [Moby word list](http://icon.shef.ac.uk/Moby/mwords.html).
